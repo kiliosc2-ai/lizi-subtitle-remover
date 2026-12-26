@@ -109,6 +109,7 @@ if ($zipSize -gt $PartSizeBytes) {
 
 Add-Sum $zipPath
 $sumsPath = Join-Path $OutDir 'SHA256SUMS.txt'
-Set-Content -LiteralPath $sumsPath -Value $sums -Encoding ascii
+# UTF-8 with BOM so Windows PowerShell 5.1 reads the Chinese file names correctly
+[System.IO.File]::WriteAllLines($sumsPath, $sums, (New-Object System.Text.UTF8Encoding($true)))
 Write-Host ("Checksums written: {0}" -f $sumsPath)
 Write-Host 'Done.'
