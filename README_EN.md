@@ -84,9 +84,9 @@ Hard-subtitle repair is estimation and reconstruction: details fully covered by 
 
 **Download**
 
-Open this repository's [Releases](../../releases) page and download `栗子去字幕-v2.1.3-win64.zip` for `v2.1.3`.
+Open this repository's [Releases](../../releases) page and download `lizi-subtitle-remover-v2.1.3-win64.zip` for `v2.1.3`.
 
-Because GitHub limits each release asset to 2 GB, the complete package is split into volumes `栗子去字幕-v2.1.3-win64.zip.001`, `.002`, ...:
+Because GitHub limits each release asset to 2 GB, the complete package is split into volumes `lizi-subtitle-remover-v2.1.3-win64.zip.001`, `.002`, ...:
 
 1. Download **all** volumes plus `merge-parts.ps1` from the Release into one folder.
 2. In that folder run:
@@ -95,7 +95,7 @@ Because GitHub limits each release asset to 2 GB, the complete package is split 
    pwsh -File .\merge-parts.ps1
    ```
 
-   The script concatenates the volumes in order, verifies the result against `SHA256SUMS.txt`, and extracts `栗子去字幕-v2.1.3-win64.zip`.
+   The script concatenates the volumes in order, verifies the result against `SHA256SUMS.txt`, and extracts `lizi-subtitle-remover-v2.1.3-win64.zip`.
 3. Extract the `栗子去字幕` folder and double-click `栗子去字幕.exe`.
 
 > Keep the whole folder: `bin` holds the video engine, `py` the AI runtime, `models` the AI models, `vendor` the model code — **do not copy the EXE alone**. On first run the appearance is the factory default (dark theme, no wallpaper); personal settings live in `%LOCALAPPDATA%\ZimuStudio\settings.json`, while `config.json` in the package only provides factory defaults.
