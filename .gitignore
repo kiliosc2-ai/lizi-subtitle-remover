@@ -1,0 +1,30 @@
+# Runtime bundle (distributed via GitHub Releases, not in git)
+bin/
+py/
+models/
+*.exe
+*.pth
+*.onnx
+*.dll
+
+# Build output and caches
+dist/
+__pycache__/
+*.pyc
+
+# Release archives
+*.zip
+*.zip.*
+*.partial
+release/
+SHA256SUMS.txt
+
+# Local / personal files
+验证报告/
+清理记录.txt
+settings.json
+studio.log
+
+# OS files
+Thumbs.db
+.DS_Store
