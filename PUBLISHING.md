@@ -68,7 +68,7 @@ git push -u origin main
    本地视频字幕去除工具：软字幕无损移除 + 硬字幕 AI 修复（FFmpeg / LaMa / STTN / ProPainter）。完全离线处理，无需安装。
 
    ### 下载与使用
-   1. 下载本页全部附件（`栗子去字幕-v2.1.3-win64.zip.001`、`.002`…… 以及 `merge-parts.ps1`、`SHA256SUMS.txt`），放到同一文件夹。
+   1. 下载本页全部附件（`lizi-subtitle-remover-v2.1.3-win64.zip.001`、`.002`…… 以及 `merge-parts.ps1`、`SHA256SUMS.txt`），放到同一文件夹。
    2. 在该文件夹运行：`pwsh -File .\merge-parts.ps1`（会自动合并分卷、校验 SHA256 并解压）。
    3. 解压后双击 `栗子去字幕.exe`。**请保留整个文件夹**（bin / py / models / vendor 缺一不可）。
 
@@ -88,7 +88,7 @@ git push -u origin main
    Local subtitle removal tool: lossless soft-subtitle removal + burned-in subtitle repair (FFmpeg / LaMa / STTN / ProPainter). Fully offline.
 
    ### Download & run
-   1. Download all assets on this page (`栗子去字幕-v2.1.3-win64.zip.001`, `.002`, ... plus `merge-parts.ps1` and `SHA256SUMS.txt`) into one folder.
+   1. Download all assets on this page (`lizi-subtitle-remover-v2.1.3-win64.zip.001`, `.002`, ... plus `merge-parts.ps1` and `SHA256SUMS.txt`) into one folder.
    2. In that folder run `pwsh -File .\merge-parts.ps1` — it merges the volumes, verifies SHA256 and extracts the zip.
    3. Run `栗子去字幕.exe` and keep the whole folder (bin / py / models / vendor are required).
 
@@ -103,10 +103,10 @@ git push -u origin main
    ```
 
 5. **Attach binaries**：把 `D:\栗子去字幕-release` 里的全部附件拖进上传区域：
-   - `栗子去字幕-v2.1.3-win64.zip.001`、`.002`……
+   - `lizi-subtitle-remover-v2.1.3-win64.zip.001`、`.002`……
    - `merge-parts.ps1`（从 `D:\栗子去字幕-github\tools\merge-parts.ps1` 复制/上传，或直接拖这个文件）
    - `SHA256SUMS.txt`
-   - **不要上传** 合并后的完整 `栗子去字幕-v2.1.3-win64.zip`（它超过 GitHub 单附件 2 GB 限制，上传会失败）。
+   - **不要上传** 合并后的完整 `lizi-subtitle-remover-v2.1.3-win64.zip`（它超过 GitHub 单附件 2 GB 限制，上传会失败）。
 6. 点击 **Publish release**。
 
 > 本机 `D:\栗子去字幕-release` 中同时保留了合并后的完整 zip（用于本地使用/自测）与分卷；上传时只选分卷、merge 脚本与校验文件。每个分卷 1,992,294,400 字节（约 1.86 GiB），低于 GitHub 的 2 GiB 单附件上限。
