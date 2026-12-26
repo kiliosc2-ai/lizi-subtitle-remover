@@ -84,9 +84,9 @@
 
 **下载**
 
-前往本仓库的 [Releases](../../releases) 页面，下载 `v2.1.3` 的 `栗子去字幕-v2.1.3-win64.zip`。
+前往本仓库的 [Releases](../../releases) 页面，下载 `v2.1.3` 的 `lizi-subtitle-remover-v2.1.3-win64.zip`。
 
-为了绕过 GitHub 单个附件 2 GB 的限制，完整包会切成分卷 `栗子去字幕-v2.1.3-win64.zip.001`、`.002`……：
+为了绕过 GitHub 单个附件 2 GB 的限制，完整包会切成分卷 `lizi-subtitle-remover-v2.1.3-win64.zip.001`、`.002`……：
 
 1. 把 Release 中的**全部分卷**以及 `merge-parts.ps1` 下载到同一个文件夹。
 2. 在该文件夹运行：
@@ -95,7 +95,7 @@
    pwsh -File .\merge-parts.ps1
    ```
 
-   脚本会按顺序合并分卷，并用 `SHA256SUMS.txt` 校验；校验通过后直接解压 `栗子去字幕-v2.1.3-win64.zip`。
+   脚本会按顺序合并分卷，并用 `SHA256SUMS.txt` 校验；校验通过后直接解压 `lizi-subtitle-remover-v2.1.3-win64.zip`。
 3. 解压后得到 `栗子去字幕` 文件夹，双击 `栗子去字幕.exe`。
 
 > 请保留整个文件夹：`bin` 是视频引擎，`py` 是 AI 运行环境，`models` 是 AI 模型，`vendor` 是模型代码，**不要只复制 EXE**。首次运行默认外观为「深色主题、无壁纸」；个人设置保存在 `%LOCALAPPDATA%\ZimuStudio\settings.json`，发布包中的 `config.json` 只提供出厂默认值。
